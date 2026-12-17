@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Page Lens</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Page Lens</h1>
+  <p id="status" class="status" role="status"></p>
+
+  <section id="inspector" hidden>
+    <h2 id="page-title" class="page-title"></h2>
+    <dl id="stats"></dl>
+    <div class="controls">
+      <button type="button" id="toggle-widget" aria-pressed="true">Скрыть виджет на странице</button>
+      <button type="button" id="hl-headings" aria-pressed="false">Подсветить заголовки</button>
+      <button type="button" id="hl-images" aria-pressed="false">Подсветить img без alt</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Заметки по доменам</h2>
+    <p id="notes-empty" hidden>Заметок пока нет.</p>
+    <ul id="notes" class="notes"></ul>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
